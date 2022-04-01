@@ -53,9 +53,9 @@
 eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI5QG5hdmVyLmNvbSJ9.nN_yyOcOwLncc-OHPMRBXdngtTHaOdEJulG5_HHKRq0
 ```
 
-- localStorage에 담아서 다음 요청부터 Authorization에 Bearer Token으로 보내주세요.
+### 코드 예시
 
-예시
+- localStorage에 담아서 다음 요청부터 Authorization에 Bearer Token으로 보내주세요.
 
 ```code
 const accessToken = localStorage.getItem("ACCESS_TOKEN");
