@@ -6,7 +6,7 @@
 
 ### URL
 
-- `POST /auth/signup`
+- `POST /auth/user`
 
 ### Request
 
@@ -36,7 +36,7 @@
 
 ## URL
 
-- `POST /auth/signin`
+- `POST /auth/login`
 
 ### Request 예시
 
