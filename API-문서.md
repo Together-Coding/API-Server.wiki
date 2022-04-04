@@ -101,3 +101,126 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 #### Response 예시
 
 - 성공(200)
+
+## 2-2. 내가 학생인 코스 리스트
+
+- 내가 학생인 코스 리스트 가져오기
+
+### URL
+
+- `GET /api/course/student`
+
+### Request
+
+- None
+
+#### Response 예시
+
+```json
+[
+    {
+        "courseId": 5,
+        "name": "컴퓨터 공학 종합 설계",
+        "description": "팀플과목."
+    },
+    {
+        "courseId": 4,
+        "name": "컴퓨터보안",
+        "description": "보안어려워"
+    },
+    {
+        "courseId": 1,
+        "name": "컴퓨터 공학 종합 설계",
+        "description": "팀플과목."
+    }
+]
+```
+
+## 2-3. 내가 강사인 코스 리스트
+
+- 내가 강사인 코스 리스트 가져오기
+
+### URL
+
+- `GET /api/course/teacher`
+
+### Request
+
+- None
+
+#### Response 예시
+
+```json
+[
+    {
+        "courseId": 5,
+        "name": "컴퓨터 공학 종합 설계",
+        "description": "팀플과목."
+    },
+    {
+        "courseId": 4,
+        "name": "컴퓨터보안",
+        "description": "보안어려워"
+    },
+    {
+        "courseId": 1,
+        "name": "컴퓨터 공학 종합 설계",
+        "description": "팀플과목."
+    }
+]
+```
+
+
+## 2-4. 수업정보와 참여자 정보
+
+- 수업정보와 참여자 정보 가져오기
+
+### URL
+
+- `GET /api/course/{courseId}`
+
+### Request
+
+- None
+
+#### Response 예시
+
+```json
+{
+    "courseId": 2,
+    "name": "마이크로 프로세서 응용",
+    "description": "어려운 과목",
+    "participants": [
+        {
+            "userId": 102,
+            "email": "teacher2@naver.com",
+            "name": "teacher2"
+        },
+        {
+            "userId": 11,
+            "email": "student11@naver.com",
+            "name": "student11"
+        },
+        {
+            "userId": 12,
+            "email": "student12@naver.com",
+            "name": "student12"
+        },
+        {
+            "userId": 13,
+            "email": "student13@naver.com",
+            "name": "student13"
+        },
+        {
+            "userId": 14,
+            "email": "student14@naver.com",
+            "name": "student14"
+        },
+        {
+            "userId": 15,
+            "email": "student15@naver.com",
+            "name": "student15"
+        }
+    ]
+}
+```
