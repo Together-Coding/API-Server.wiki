@@ -25,10 +25,11 @@
     "name": "홍길동"
 }
 ```
-
 #### Response 예시
 
 - 성공(200)
+
+---
 
 ## 1-2. 로그인
 
@@ -102,6 +103,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 
+---
+
 ## 2-2. 내가 학생인 코스 리스트
 
 - 내가 학생인 코스 리스트 가져오기
@@ -136,6 +139,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ]
 ```
 
+---
 ## 2-3. 내가 강사인 코스 리스트
 
 - 내가 강사인 코스 리스트 가져오기
@@ -169,7 +173,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     }
 ]
 ```
-
+---
 
 ## 2-4. 수업정보와 참여자 정보
 
@@ -224,3 +228,4 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+---
