@@ -66,7 +66,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```
 ---
-## 1-3. 토큰확인
+## 1-3. 토큰 확인
 
 - 토큰의 정보들을 확인한다.
 
