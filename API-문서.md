@@ -65,3 +65,39 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```
 ---
+
+# 2. Course
+
+## 1-1. 회원가입
+
+- 회원가입
+
+### URL
+
+- `POST /api/course`
+
+### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name        | body | true     | 코스 이름                       |
+| password     | body | true     | 코스 비밀번호 |
+| teacherName   | body | true     | 코스 강사메일                 |
+| description   | body | true     | 코스 설명                 |
+| participants   | body | true     | 참여자 이메일 배열                 |
+
+#### Request 예시
+
+```json
+{
+    "name": "컴퓨터 공학 종합 설계",
+    "password": "1234",
+    "teacherName": "teacher@naver.com",
+    "description": "컴퓨터 공학과 졸업작품",
+    "participant": ["student1@naver.com", "student2@naver.com", "student3@naver.com"]
+}
+```
+
+#### Response 예시
+
+- 성공(200)
