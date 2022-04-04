@@ -68,9 +68,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 # 2. Course
 
-## 1-1. 회원가입
+## 2-1. 수업 개설
 
-- 회원가입
+- 수업 개설
 
 ### URL
 
