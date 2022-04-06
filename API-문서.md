@@ -72,10 +72,14 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ### URL
 
-- `GET /auth/token?jwt={tokenStr}`
+- `POST /auth/token`
 
-### Request
-- None
+### Request 예시
+```json
+{
+"token":"eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDkwNzAxMjgsImV4cCI6MTY1MTY2MjEyOCwic3ViIjoic3R1ZGVudDFAbmF2ZXIuY29tIn0.rZID5ekTVeitq7Azql8xffGqjL_LXHzORndLuIbT45o"
+}
+``` 
 
 #### Response 예시
 
