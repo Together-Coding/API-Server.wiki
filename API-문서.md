@@ -59,9 +59,19 @@
 
 ### Response 예시
 
-```text
-eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI5QG5hdmVyLmNvbSJ9.nN_yyOcOwLncc-OHPMRBXdngtTHaOdEJulG5_HHKRq0
-```
+- 성공
+    `200 OK` `text/plain`
+    ```text
+    eyJhbGciOiJIUzI1NiJ9.eyJpYXQiOjE2NDg1NDA3NjYsImV4cCI6MTY1MTEzMjc2Niwic3ViIjoiMzI5QG5hdmVyLmNvbSJ9.nN_yyOcOwLncc-OHPMRBXdngtTHaOdEJulG5_HHKRq0
+     ```
+- 실패
+    `401 Unauthorized` `application/json`
+    ```json
+    {
+        "code": "401",
+        "message": "자격 증명에 실패하였습니다."
+    }
+    ```
 
 ### 코드 예시
 
