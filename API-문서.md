@@ -28,7 +28,16 @@
 #### Response 예시
 
 - 성공(200)
-
+- 실패(409 Conflict) : 중복된 이메일이 존재하는 경우
+- 실패(400 Bad Request)
+    ```json
+    {
+        "exception": "MethodArgumentNotValidException",
+        "errors": {
+            "password": "비밀번호는 영어와 숫자로 포함해서 8~20자리 이내로 입력해주세요."
+        }
+    }
+    ```
 ---
 
 ## 1-2. 로그인
