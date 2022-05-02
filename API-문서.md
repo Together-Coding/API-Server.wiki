@@ -391,7 +391,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```json
 {
     "email": "newbie@korea.kr",
-    "courseId": "3L"
+    "courseId": 3
 }
 ```
 
