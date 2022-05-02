@@ -5,7 +5,7 @@
 | User     | [회원가입](#1-1-회원가입)                      | POST   | /auth/user                         |
 |          | [로그인](#1-2-로그인)                         | POST   | /auth/login                     |
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
-|          | [개인정보 수정](#1-4-정보-수정)                   | PUT    | /api/user               |
+|          | [이름 수정](#1-4-정보-수정)                   | PUT    | /api/user               |
 |          | [비밀번호 변경](#1-5-비밀번호-변경)                   | PUT    | /api/user/password            |
 | Course   | [코스 개설](#2-1-코스-개설)            | POST    | /api/course                        |
 |          | [코스 조회(학생)](#2-2-내가-학생인-코스-목록)            | GET    | /api/course/student            |
@@ -136,6 +136,27 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 
 - 성공(200)
+
+---
+## 1-5. 이름 변경
+
+- 이름을 변경한다.
+
+### URL
+
+- `PUT /api/user`
+
+### Request 예시
+```json
+{
+    "name" : "로니콜먼"
+}
+``` 
+
+#### Response 예시
+
+- 성공(200)
+
 
 ---
 ## 1-5. 비밀번호 변경
