@@ -14,6 +14,7 @@
 |          | [코스 수정](#2-5-코스-수정)            | PUT    | /api/course/{courseId}             |
 |          | [코스 삭제](#2-6-코스-삭제)            | DELETE    | /api/course/{courseId}             |
 |          | [코스 비밀번호 변경](#2-7-비밀번호-변경)            | PUT    | /api/course/password             |
+|          | [코스 수강생 추가](#2-8-수강생-추가)            | PUT    | /api/course/participant             |
 | Lesson   | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
 |          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
@@ -343,6 +344,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+---
 ## 2-5. 코스 수정 (작성중...)
 
 - 코스를 수정한다.
