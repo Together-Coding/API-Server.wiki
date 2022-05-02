@@ -343,7 +343,23 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+---
+## 2-5. 코스 삭제
 
+- 코스를 삭제한다.
+
+### URL
+
+- `DELETE /api/course/{courseId}`
+
+### Request
+
+- None
+
+#### Response 예시
+
+- 성공(200)
+---
 # 3. Lesson 
 
 
