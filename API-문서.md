@@ -9,7 +9,7 @@
 | Lesson     | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
 |          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
-|          | [레슨설명 수정](#3-4-레슨-설명 수정)  | PUT    | /api/lesson/description/{lessonId} |
+|          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
 
 
