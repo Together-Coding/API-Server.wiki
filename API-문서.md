@@ -6,10 +6,11 @@
 |          | [로그인](#1-2-로그인)                         | POST   | /auth/login                     |
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
 | Course | [코스 개설](#2-1-코스-개설)            | POST    | /api/course                        |
-| Lesson     | [수업 개설](수업 개설)                   | POST    | /api/lesson |
-|          | [수업명 수정](수업명 수정)                   | PUT    | /api/lesson/name/{lessonId}               |
-|          | [수업소개 수정](수업소개 수정)                   | PUT    | /api/lesson/description/{lessonId}     |
-|          | [수업 삭제](수업 삭제)                   | DELETE    | /api/lesson    |
+| Lesson     | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
+|          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
+|          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
+|          | [레슨설명 수정](#3-4-레슨설명 수정)  | PUT    | /api/lesson/description/{lessonId} |
+|          | [레슨 삭제](레슨 삭제)                   | DELETE    | /api/lesson    |
 
 
 # 1. User 
@@ -294,13 +295,13 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 ---
 
-## 2-4. 수업정보와 참여자 정보
+## 3-1. 레슨 목록
 
-- 수업정보와 참여자 정보 가져오기
+- 레슨 목록 가져오기
 
 ### URL
 
-- `GET /api/course/{courseId}`
+- `GET /api/lesson/{courseId}`
 
 ### Request
 
@@ -334,3 +335,85 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+---
+
+## 3-2. 레슨 개설
+
+- 레슨 개설하기
+
+### URL
+
+- `POST /api/lesson/{courseId}`
+
+### Request
+```json
+{
+    "name" : "함수와 문자열",
+    "description" : "함수와 문자열에 대해 알아봅시다.",
+    "courseId" : "99"
+}
+```
+
+### Response 예시
+
+- 성공(200)
+
+---
+
+## 3-3. 레슨명 수정
+
+- 레슨명 수정하기
+
+### URL
+
+- `PUT /api/lesson/name/{lessonId}`
+
+### Request
+```json
+{
+    "name" : "메서드와 문자열"
+}
+```
+
+### Response 예시
+
+- 성공(200)
+
+---
+
+## 3-4. 레슨 설명 수정
+
+- 레슨 설명 수정하기
+
+### URL
+
+- `PUT /api/lesson/description/{lessonId}`
+
+### Request
+```json
+{
+    "description" : "이번주는 휴강합니다."
+}
+```
+
+### Response 예시
+
+- 성공(200)
+
+
+---
+
+## 3-4. 레슨 삭제
+
+- 레슨 삭제하기
+
+### URL
+
+- `DELETE /api/lesson/{lessonId}`
+
+### Request
+- none
+
+### Response 예시
+
+- 성공(200)
