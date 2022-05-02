@@ -293,3 +293,44 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 }
 ```
 ---
+
+## 2-4. 수업정보와 참여자 정보
+
+- 수업정보와 참여자 정보 가져오기
+
+### URL
+
+- `GET /api/course/{courseId}`
+
+### Request
+
+- None
+
+#### Response 예시
+
+```json
+{
+    [
+        {
+            "id": 102,
+            "name": "모두를 위한 프로그래밍: 파이썬",
+            "description": "Getting Started with Python"
+        },
+        {
+            "id": 104,
+            "name": "파이썬 자료구조",
+            "description": "Python Data Structures"
+        },
+{
+            "id": 105,
+            "name": "파이썬을 이용한 웹 스크래핑",
+            "description": "Using Python to Access Web Data"
+        },
+{
+            "id": 106,
+            "name": "파이썬을 이용한 데이터베이스 처리",
+            "description": "Using Databases With Python"
+        }
+    ]
+}
+```
