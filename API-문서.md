@@ -378,6 +378,28 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 ---
+## 2-8. 수강생 추가
+
+- 코스에 수강생을 추가한다.
+
+### URL
+
+- `POST /api/course/student`
+
+### Request
+
+```json
+{
+    "email": "newbie@korea.kr",
+    "courseId": "3L"
+}
+```
+
+#### Response 예시
+
+- 성공(200)
+---
+
 # 3. Lesson 
 
 
