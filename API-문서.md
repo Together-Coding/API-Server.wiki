@@ -5,8 +5,11 @@
 | User     | [회원가입](#1-1-회원가입)                      | POST   | /auth/user                         |
 |          | [로그인](#1-2-로그인)                         | POST   | /auth/login                     |
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
-| Course | [카테고리 목록 조회](#2-1-수업-개설)            | POST    | /api/course                        |
-| Lesson     | []()                   | GET    | //
+| Course | [코스 개설](#2-1-코스-개설)            | POST    | /api/course                        |
+| Lesson     | [수업 개설](수업 개설)                   | POST    | /api/lesson |
+|          | [수업명 수정](수업명 수정)                   | PUT    | /api/lesson/name/{lessonId}               |
+|          | [수업소개 수정](수업소개 수정)                   | PUT    | /api/lesson/description/{lessonId}     |
+|          | [수업 삭제](수업 삭제)                   | DELETE    | /api/lesson    |
 
 
 # 1. User 
