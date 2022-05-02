@@ -296,6 +296,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+
+# 3. Lesson 
 ---
 
 ## 3-1. 레슨 목록
