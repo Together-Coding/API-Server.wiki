@@ -138,7 +138,38 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 - 성공(200)
 
 ---
+## 1-5. 비밀번호 변경
 
+- 비밀번호를 변경한다.
+
+### URL
+
+- `PUT /api/user/password`
+
+### Request 예시
+```json
+{
+    "currentPassword" : "aaaAAA!@#",
+    "newPassword" : "bbbBBB!@#",
+    "checkPassword" : "bbbBBB!@#",
+}
+``` 
+
+#### Response 예시
+
+```json
+{
+    "userId": 1,
+    "email": "student1@naver.com",
+    "issuedAt": "2022-04-04T11:02:08.000+00:00",
+    "expiredAt": "2022-05-04T11:02:08.000+00:00",
+    "valid": true
+}
+```
+
+- 성공(200)
+
+---
 
 # 2. Course
 
