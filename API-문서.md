@@ -7,7 +7,7 @@
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
 |          | [이름 수정](#1-4-정보-수정)                   | PUT    | /api/user               |
 |          | [비밀번호 변경](#1-5-비밀번호-변경)                   | PUT    | /api/user/password            |
-| Course   | [코스 개설](#2-1-코스-개설)            | POST    | /api/course                        |
+| Course   | [코스 개설](#2-1-수업-개설)            | POST    | /api/course                        |
 |          | [코스 조회(학생)](#2-2-내가-학생인-코스-목록)            | GET    | /api/course/student            |
 |          | [코스 조회(선생)](#2-3-내가-강사인-코스-목록)            | GET    | /api/course/teacher                |
 |          | [코스 정보](#2-4-수업정보와-참여자-정보)            | GET    | /api/course/{courseId}             |
