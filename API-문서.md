@@ -343,8 +343,24 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
     ]
 }
 ```
+## 2-5. 코스 수정 (작성중...)
+
+- 코스를 수정한다.
+
+### URL
+
+- `PUT /api/course/{courseId}`
+
+### Request
+
+- None
+
+#### Response 예시
+
+- 성공(200)
 ---
-## 2-5. 코스 삭제
+
+## 2-6. 코스 삭제
 
 - 코스를 삭제한다.
 
