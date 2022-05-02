@@ -157,16 +157,6 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 #### Response 예시
 
-```json
-{
-    "userId": 1,
-    "email": "student1@naver.com",
-    "issuedAt": "2022-04-04T11:02:08.000+00:00",
-    "expiredAt": "2022-05-04T11:02:08.000+00:00",
-    "valid": true
-}
-```
-
 - 성공(200)
 
 ---
