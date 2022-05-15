@@ -221,7 +221,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ---
 
-## 2-2. 내가 학생인 코스 리스트
+## 2-2. 내가 학생인 코스 목록
 
 - 내가 학생인 코스 리스트 가져오기
 
@@ -256,7 +256,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```
 
 ---
-## 2-3. 내가 강사인 코스 리스트
+## 2-3. 내가 강사인 코스 목록
 
 - 내가 강사인 코스 리스트 가져오기
 
