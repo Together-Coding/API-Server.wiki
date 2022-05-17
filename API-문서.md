@@ -128,18 +128,22 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 #### Response 예시
 
+- 성공(200)
+
 ```json
 {
-    "userId": 1,
-    "email": "student1@naver.com",
-    "issuedAt": "2022-04-04T11:02:08.000+00:00",
-    "expiredAt": "2022-05-04T11:02:08.000+00:00",
+    "userId": 101,
+    "email": "teacher1@naver.com",
+    "errorMsg": null,
+    "issuedAt": "2022-05-17T07:31:07.000+00:00",
+    "expiredAt": "2022-06-16T07:31:07.000+00:00",
     "valid": true
 }
 ```
-
-- 성공(200)
-
+- 실패
+```text
+JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a difference of 1118839319 milliseconds.  Allowed clock skew: 0 milliseconds.
+```
 ---
 ## 1-5. 이름 변경
 
@@ -299,39 +303,46 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "courseId": 2,
-    "name": "마이크로 프로세서 응용",
-    "description": "어려운 과목",
+    "teacherEmail": "teacher1@naver.com",
+    "teacherName": "teacher1",
+    "courseId": 21,
+    "name": "코스21",
+    "description": "설명21",
     "participants": [
         {
-            "userId": 102,
-            "email": "teacher2@naver.com",
-            "name": "teacher2"
+            "userId": 101,
+            "email": "teacher1@naver.com",
+            "name": "teacher1"
         },
         {
-            "userId": 11,
-            "email": "student11@naver.com",
-            "name": "student11"
+            "userId": 100,
+            "email": "student100@naver.com",
+            "name": "student100"
         },
         {
-            "userId": 12,
-            "email": "student12@naver.com",
-            "name": "student12"
+            "userId": 99,
+            "email": "student99@naver.com",
+            "name": "student99"
         },
         {
-            "userId": 13,
-            "email": "student13@naver.com",
-            "name": "student13"
+            "userId": 98,
+            "email": "student98@naver.com",
+            "name": "student98"
         },
         {
-            "userId": 14,
-            "email": "student14@naver.com",
-            "name": "student14"
+            "userId": 97,
+            "email": "student97@naver.com",
+            "name": "student97"
         },
         {
-            "userId": 15,
-            "email": "student15@naver.com",
-            "name": "student15"
+            "userId": 96,
+            "email": "student96@naver.com",
+            "name": "student96"
+        },
+        {
+            "userId": 95,
+            "email": "student95@naver.com",
+            "name": "student95"
         }
     ]
 }
