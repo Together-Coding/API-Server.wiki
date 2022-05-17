@@ -21,7 +21,7 @@
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
 |          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
-
+|File      | [파일 업로드](#3-1-파일-업로드)                   | POST    | /api/file    |
 
 # 1. User 
 
@@ -548,3 +548,27 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Response 예시
 
 - 성공(200)
+---
+# 4. File
+
+## 3-1. 파일 업로드
+
+- 수업 템플릿 파일 업로드(선생만 업로드 가능)
+
+### URL
+
+- `POST /api/file`
+
+### Request
+```json
+{
+   "url" : "파일경로",
+   "lessonId" : 21
+}
+```
+
+### Response
+
+- 성공(200)
+
+---
