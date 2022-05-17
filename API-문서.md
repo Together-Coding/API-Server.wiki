@@ -14,7 +14,7 @@
 |          | [코스 수정](#2-5-코스-수정)            | PUT    | /api/course/{courseId}             |
 |          | [코스 삭제](#2-6-코스-삭제)            | DELETE    | /api/course/{courseId}             |
 |          | [코스 비밀번호 변경](#2-7-비밀번호-변경)            | PUT    | /api/course/password             |
-|          | [코스 수강생 추가](#2-8-수강생-추가)            | PUT    | /api/course/participant |
+|          | [코스 수강생 추가](#2-8-수강생-추가)            | POST    | /api/course/student |
 |          | [코스 강사 변경](#2-9-강사-변경)            | PUT    | /api/course/teacher |
 | Lesson   | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
 |          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
@@ -403,8 +403,8 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ```json
 {
-    "email": "newbie@korea.kr",
-    "courseId": 3
+    "emails" : ["student59@naver.com","student49@naver.com","student57@naver.com"],
+    "courseId" : 21
 }
 ```
 
