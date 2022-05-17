@@ -369,6 +369,28 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 ---
+
+## 2-7. 비밀번호 변경
+
+- 코스 비밀번호 변경
+
+### URL
+
+- `PUT /api/course/password`
+
+### Request
+```json
+{
+   "courseId" : 21,
+   "password" : "1234"
+}
+```
+
+#### Response 예시
+
+- 성공(200)
+---
+
 ## 2-8. 수강생 추가
 
 - 코스에 수강생을 추가한다.
