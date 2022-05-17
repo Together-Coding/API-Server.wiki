@@ -21,7 +21,8 @@
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
 |          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
-|File      | [파일 업로드](#3-1-파일-업로드)                   | POST    | /api/file    |
+|File      | [파일 업로드](#4-1-파일-업로드)                   | POST    | /api/file    |
+|Participant      | [닉네임 변경](#5-1-닉네임-변경)                   | PUT    | /api/participant    |
 
 # 1. User 
 
@@ -551,7 +552,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ---
 # 4. File
 
-## 3-1. 파일 업로드
+## 4-1. 파일 업로드
 
 - 수업 템플릿 파일 업로드(선생만 업로드 가능)
 
@@ -564,6 +565,29 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 {
    "url" : "파일경로",
    "lessonId" : 21
+}
+```
+
+### Response
+
+- 성공(200)
+
+---
+# 5. Participant
+
+## 5-1. 닉네임 변경
+
+- 코스의 닉네임 변경
+
+### URL
+
+- `PUT /api/participant`
+
+### Request
+```json
+{
+   "courseId" : 21,
+   "nickname" : "침착맨"
 }
 ```
 
