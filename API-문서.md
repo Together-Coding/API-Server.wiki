@@ -7,6 +7,7 @@
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
 |          | [이름 수정](#1-4-정보-수정)                   | PUT    | /api/user               |
 |          | [비밀번호 변경](#1-5-비밀번호-변경)                   | PUT    | /api/user/password            |
+|          | [정보 조회](#1-6-정보조회)                   | GET    | /api/user            |
 | Course   | [코스 개설](#2-1-수업-개설)            | POST    | /api/course                        |
 |          | [코스 조회(학생)](#2-2-내가-학생인-코스-목록)            | GET    | /api/course/student            |
 |          | [코스 조회(선생)](#2-3-내가-강사인-코스-목록)            | GET    | /api/course/teacher                |
@@ -188,6 +189,30 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - 성공(200)
 
 ---
+## 1-6. 정보조회
+
+- 유저의 정보 조회
+
+### URL
+
+- `GET /api/user`
+
+### Request
+
+- None
+
+#### Response
+
+- 성공(200)
+```json
+{
+    "userId": 101,
+    "name": "teacher1",
+    "email": "teacher1@naver.com"
+}
+```
+---
+
 
 # 2. Course
 
