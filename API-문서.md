@@ -14,7 +14,8 @@
 |          | [코스 수정](#2-5-코스-수정)            | PUT    | /api/course/{courseId}             |
 |          | [코스 삭제](#2-6-코스-삭제)            | DELETE    | /api/course/{courseId}             |
 |          | [코스 비밀번호 변경](#2-7-비밀번호-변경)            | PUT    | /api/course/password             |
-|          | [코스 수강생 추가](#2-8-수강생-추가)            | PUT    | /api/course/participant             |
+|          | [코스 수강생 추가](#2-8-수강생-추가)            | PUT    | /api/course/participant |
+|          | [코스 강사 변경](#2-9-강사-변경)            | PUT    | /api/course/teacher |
 | Lesson   | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
 |          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
@@ -187,7 +188,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 ## 2-1. 수업 개설
 
-- 수업 개설
+- 일단 개설한 사람이 teacher로 설정됨
 
 ### URL
 
@@ -199,9 +200,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 |--------------|------|----------|-----------------------------|
 | name        | body | true     | 코스 이름                       |
 | password     | body | true     | 코스 비밀번호 |
-| teacherName   | body | true     | 코스 강사메일                 |
 | description   | body | true     | 코스 설명                 |
-| participants   | body | true     | 참여자 이메일 배열                 |
 
 #### Request 예시
 
@@ -209,9 +208,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 {
     "name": "컴퓨터 공학 종합 설계",
     "password": "1234",
-    "teacherName": "teacher@naver.com",
-    "description": "컴퓨터 공학과 졸업작품",
-    "participant": ["student1@naver.com", "student2@naver.com", "student3@naver.com"]
+    "description": "컴퓨터 공학과 졸업작품"
 }
 ```
 
@@ -238,19 +235,16 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```json
 [
     {
-        "courseId": 5,
-        "name": "컴퓨터 공학 종합 설계",
-        "description": "팀플과목."
+        "courseId": 26,
+        "name": "코스26",
+        "description": "설명26",
+        "role": "student"
     },
     {
-        "courseId": 4,
-        "name": "컴퓨터보안",
-        "description": "보안어려워"
-    },
-    {
-        "courseId": 1,
-        "name": "컴퓨터 공학 종합 설계",
-        "description": "팀플과목."
+        "courseId": 9,
+        "name": "코스9",
+        "description": "설명9",
+        "role": "student"
     }
 ]
 ```
@@ -273,19 +267,16 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ```json
 [
     {
-        "courseId": 5,
-        "name": "컴퓨터 공학 종합 설계",
-        "description": "팀플과목."
+        "courseId": 21,
+        "name": "코스21",
+        "description": "설명21",
+        "role": "teacher"
     },
     {
-        "courseId": 4,
-        "name": "컴퓨터보안",
-        "description": "보안어려워"
-    },
-    {
-        "courseId": 1,
-        "name": "컴퓨터 공학 종합 설계",
-        "description": "팀플과목."
+        "courseId": 10,
+        "name": "코스10",
+        "description": "설명10",
+        "role": "teacher"
     }
 ]
 ```
@@ -399,6 +390,24 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 
 - 성공(200)
 ---
+## 2-9. 강사 변경
+
+- 강사 변경
+
+### URL
+- `PUT /api/course/teacher`
+
+### Request
+
+```json
+{
+    "courseId" : 21,
+    "teacherEmail" : "teacher2@naver.com"
+}
+```
+### Response
+- None
+
 
 # 3. Lesson 
 
@@ -418,30 +427,22 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 #### Response 예시
 
 ```json
-{
-    [
-        {
-            "id": 102,
-            "name": "모두를 위한 프로그래밍: 파이썬",
-            "description": "Getting Started with Python"
-        },
-        {
-            "id": 104,
-            "name": "파이썬 자료구조",
-            "description": "Python Data Structures"
-        },
-{
-            "id": 105,
-            "name": "파이썬을 이용한 웹 스크래핑",
-            "description": "Using Python to Access Web Data"
-        },
-{
-            "id": 106,
-            "name": "파이썬을 이용한 데이터베이스 처리",
-            "description": "Using Databases With Python"
-        }
-    ]
-}
+[
+    {
+        "lessonId": 1,
+        "courseId": 21,
+        "name": "새로운 레슨",
+        "description": "설명",
+        "fileUrl": null
+    },
+    {
+        "lessonId": 2,
+        "courseId": 21,
+        "name": "새로운 레슨2",
+        "description": "설명2",
+        "fileUrl": null
+    }
+]
 ```
 ---
 
@@ -456,9 +457,9 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 ### Request
 ```json
 {
-    "name" : "함수와 문자열",
-    "description" : "함수와 문자열에 대해 알아봅시다.",
-    "courseId" : "99"
+    "name": "새로운 레슨2",
+    "description" : "설명2",
+    "courseId" : 21
 }
 ```
 
