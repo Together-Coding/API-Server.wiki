@@ -518,7 +518,8 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 {
     "name": "새로운 레슨2",
     "description" : "설명2",
-    "courseId" : 21
+    "courseId" : 21,
+    "lang_image_id": 1 
 }
 ```
 
