@@ -75,7 +75,12 @@
 
 - `POST /auth/login`
 
-### Request 예시
+### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| email        | body | true     | 이메일(아이디)                  |
+| password     | body | true     | 비밀번호 |
 
 ```json
 {
@@ -155,6 +160,12 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/user`
 
 ### Request 예시
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name        | body | true     | 변경할 이름                       |
+
+
 ```json
 {
     "name" : "로니콜먼"
@@ -176,6 +187,14 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/user/password`
 
 ### Request 예시
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| currentPassword        | body | true     | 현재 비밀번호                       |
+| newPassword     | body | true     | 변경할 비밀번호 |
+| checkPassword   | body | true     | 확인용 비밀번호                 |
+
+
+
 ```json
 {
     "currentPassword" : "aaaAAA!@#",
@@ -437,6 +456,12 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `POST /api/course/student`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| emails        | body | true     | 추가할 학생 이메일 목록                   |
+| courseId     | body | true     | 코스 pk |
+
+
 
 ```json
 {
@@ -457,6 +482,13 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/course/teacher`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| courseId        | body | true     | 코스 pk                       |
+| teacherEmail    | body | true     | 바꿀 강사 이메일 |
+
+
+
 
 ```json
 {
@@ -514,6 +546,14 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `POST /api/lesson/{courseId}`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name        | body | true     | 코스 이름                       |
+| courseId     | body | true     | 코스 pk      |
+| description   | body | true     | 코스 설명                 |
+| lang_image_id   | body | true     | 언어설정                 |
+
+
 ```json
 {
     "name": "새로운 레슨2",
@@ -538,6 +578,11 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/lesson/name/{lessonId}`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name        | body | true     | 수정할 이름                       |
+
+
 ```json
 {
     "name" : "메서드와 문자열"
@@ -559,6 +604,11 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/lesson/description/{lessonId}`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| description       | body | true     | 수정할 설명내용                       |
+
+
 ```json
 {
     "description" : "이번주는 휴강합니다."
@@ -589,7 +639,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ---
 # 4. File
 
-## 4-1. 파일 업로드
+## 4-1. 파일 업로드 (미완, 구현X)
 
 - 수업 템플릿 파일 업로드(선생만 업로드 가능)
 
@@ -621,6 +671,13 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/participant`
 
 ### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| courseId        | body | true     | 코스 pk                       |
+| nickname        | body | true     | 수정할 닉네임                       |
+
+
 ```json
 {
    "courseId" : 21,
