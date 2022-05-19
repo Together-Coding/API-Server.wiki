@@ -543,7 +543,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 
 ### URL
 
-- `POST /api/lesson/{courseId}`
+- `POST /api/lesson`
 
 ### Request
 | param        | type | required | description                 |
