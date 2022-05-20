@@ -392,7 +392,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 }
 ```
 ---
-## 2-5. 코스 수정 (작성중...)
+## 2-5. 코스 수정
 
 - 코스를 수정한다.
 
@@ -401,12 +401,25 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 - `PUT /api/course/{courseId}`
 
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| name        | body | false     | 수정할 이름                  |
+| description     | body | false     | 수정할 설명 |
 
-- None
+### Request 예시
+
+```json
+{
+   "name" : "새로운 수업명",
+   "description: "새로운 설명"
+}
+```
 
 #### Response 예시
 
 - 성공(200)
+
+- 실패(403)
 ---
 
 ## 2-6. 코스 삭제
