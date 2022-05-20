@@ -5,7 +5,7 @@
 | User     | [회원가입](#1-1-회원가입)                      | POST   | /auth/user                         |
 |          | [로그인](#1-2-로그인)                         | POST   | /auth/login                     |
 |          | [토큰 확인](#1-3-토큰-확인)                   | POST    | /api/token               |
-|          | [이름 수정](#1-4-정보-수정)                   | PUT    | /api/user               |
+|          | [이름 수정](#1-4-이름-변경)                   | PUT    | /api/user               |
 |          | [비밀번호 변경](#1-5-비밀번호-변경)                   | PUT    | /api/user/password            |
 |          | [정보 조회](#1-6-정보조회)                   | GET    | /api/user            |
 | Course   | [코스 개설](#2-1-수업-개설)            | POST    | /api/course                        |
@@ -151,7 +151,7 @@ const accessToken = localStorage.getItem("ACCESS_TOKEN");
 JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a difference of 1118839319 milliseconds.  Allowed clock skew: 0 milliseconds.
 ```
 ---
-## 1-5. 이름 변경
+## 1-4. 이름 변경
 
 - 이름을 변경한다.
 
