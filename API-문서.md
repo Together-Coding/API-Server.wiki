@@ -411,7 +411,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ```json
 {
    "name" : "새로운 수업명",
-   "description: "새로운 설명"
+   "description": "새로운 설명"
 }
 ```
 
