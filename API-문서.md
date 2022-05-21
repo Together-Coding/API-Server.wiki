@@ -17,6 +17,7 @@
 |          | [코스 비밀번호 변경](#2-7-비밀번호-변경)            | PUT    | /api/course/password             |
 |          | [코스 수강생 추가](#2-8-수강생-추가)            | POST    | /api/course/student |
 |          | [코스 강사 변경](#2-9-강사-변경)            | PUT    | /api/course/teacher |
+|          | [코스 비밀번호 확인](#2-10-비밀번호-확인)            | POST    | /api/course/password |
 | Lesson   | [레슨 목록](#3-1-레슨-목록)                   | GET    | /api/lesson/{courseId} |
 |          | [레슨 개설](#3-2-레슨-개설)                   | POST    | /api/lesson    |               
 |          | [레슨명 수정](#3-3-레슨명-수정)    | PUT    | /api/lesson/name/{lessonId}     |
@@ -511,6 +512,35 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ```
 ### Response
 - None
+
+## 2-10. 비밀번호 확인            
+- 수강생이 비밀번호 알면 강의수강 가능
+### URL
+
+- `POST /api/course/password`
+
+### Request
+```json
+{
+    "courseId" : 1,
+    "password" : "1234"
+}
+```
+#### Response 예시
+
+- 비밀번호 맞았을 때(200)
+```json
+{
+    "valid": true
+}
+```
+
+- 비밀번호 틀렸을 때(200)
+```json
+{
+    "valid": false
+}
+```
 
 
 # 3. Lesson 
