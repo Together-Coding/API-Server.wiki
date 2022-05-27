@@ -763,7 +763,10 @@ https://together-coding-assets.s3.ap-northeast-2.amazonaws.com/?X-Amz-Algorithm=
 - 성공(200)
 ```json
 ```
-
+- 실패(403)
+```json
+   "message" : "권한이 없습니다."
+```
 ---
 
 # 5. Participant
