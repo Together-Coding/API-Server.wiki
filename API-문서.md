@@ -24,7 +24,7 @@
 |          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
 |File      | [파일 업로드](#4-1-파일-업로드)                   | POST    | /api/file    |
-|          | [파일 다운로드](#4-2-파일-다운로드)                   | POST    | /api/file    |
+|          | [파일 다운로드](#4-2-파일-다운로드)                   | POST    | /api/file/url    |
 |          | [파일 삭제](#4-3-파일-삭제)                   | DELETE    | /api/file    |
 |Participant      | [닉네임 변경](#5-1-닉네임-변경)                   | PUT    | /api/participant    |
 
