@@ -699,6 +699,24 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 
 ![image](https://user-images.githubusercontent.com/99577463/170644707-e84c382c-7292-49ba-b35e-57f01fa5ff18.png)
 
+- 리액트 예시
+```code
+const onCreate = () => {
+    let formData = new FormData()
+
+    formData.append("file", files[0])
+
+    let variables = [{
+      courseId: 1,
+      lessonId: 1
+    }]
+
+    formData.append("updateDTO", new Blob([JSON.stringify(variables)], {type: "application/json"}))
+    
+    Axios.post("/api/file", formData)
+  }
+```
+
 ### Response
 
 - 성공(200)
@@ -799,36 +817,6 @@ https://together-coding-assets.s3.ap-northeast-2.amazonaws.com/?X-Amz-Algorithm=
 - 성공(200)
 
 
-
-### Response
-
-- 성공(200)
-
----
-# 5. Participant
-
-## 5-1. 닉네임 변경
-
-- 코스의 닉네임 변경
-
-### URL
-
-- `PUT /api/participant`
-
-### Request
-
-| param        | type | required | description                 |
-|--------------|------|----------|-----------------------------|
-| courseId        | body | true     | 코스 pk                       |
-| nickname        | body | true     | 수정할 닉네임                       |
-
-
-```json
-{
-   "courseId" : 21,
-   "nickname" : "침착맨"
-}
-```
 
 ### Response
 
