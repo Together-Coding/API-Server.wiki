@@ -711,7 +711,7 @@ const onCreate = () => {
       lessonId: 1
     }]
 
-    formData.append("updateDTO", new Blob([JSON.stringify(variables)], {type: "application/json"}))
+    formData.append("uploadDTO", new Blob([JSON.stringify(variables)], {type: "application/json"}))
     
     Axios.post("/api/file", formData)
   }
