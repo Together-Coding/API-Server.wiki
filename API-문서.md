@@ -24,6 +24,8 @@
 |          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
 |File      | [파일 업로드](#4-1-파일-업로드)                   | POST    | /api/file    |
+|          | [파일 다운로드](#4-2-파일-다운로드)                   | GET    | /api/file    |
+|          | [파일 삭제](#4-3-파일-삭제)                   | DELETE    | /api/file    |
 |Participant      | [닉네임 변경](#5-1-닉네임-변경)                   | PUT    | /api/participant    |
 
 # 1. User 
@@ -682,7 +684,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ---
 # 4. File
 
-## 4-1. 파일 업로드 (미완, 구현X)
+## 4-1. 파일 업로드
 
 - 수업 템플릿 파일 업로드(선생만 업로드 가능)
 
@@ -690,13 +692,109 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 
 - `POST /api/file`
 
+### Request 예시
+
+- `.zip` 파일만 허용
+
+![image](https://user-images.githubusercontent.com/99577463/170644707-e84c382c-7292-49ba-b35e-57f01fa5ff18.png)
+
+### Response
+
+- 성공(200)
+```json
+```
+- 실패(403)
+```json
+   "message" : "권한이 없습니다."
+```
+---
+
+## 4-2. 파일 다운로드
+
+- S3의 Presigned URL 반환
+
+### URL
+
+- `POST /api/file/url`
+
+
+
 ### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| fileUrl        | body | true     | 파일경로                       |
+| lessonId        | body | true     | 레슨 pk                       |
+
 ```json
 {
-   "url" : "파일경로",
-   "lessonId" : 21
+    "fileUrl" : "course/1/1/asdf.zip",
+    "lessonId" : 1
 }
 ```
+### Response
+```url
+https://together-coding-assets.s3.ap-northeast-2.amazonaws.com/?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220527T061337Z&X-Amz-SignedHeaders=host&X-Amz-Expires=604799&X-Amz-Credential=AKIARLQYG5PYPN25RYOC%2F20220527%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=8b747585adf24a3313d58eaddef07c77819f3a144ddbae06e5a16511f65bd440
+```
+---
+## 4-3. 파일 삭제
+
+- 레슨의 파일 삭제
+
+### URL
+
+- `DELETE /api/file`
+
+
+
+### Request
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| fileUrl        | body | true     | 파일경로                       |
+| lessonId        | body | true     | 레슨 pk                       |
+
+```json
+{
+    "fileUrl" : "course/1/1/asdf.zip",
+    "lessonId" : 1
+}
+```
+### Response
+- 성공(200)
+```json
+```
+
+---
+
+# 5. Participant
+
+## 5-1. 닉네임 변경
+
+- 코스의 닉네임 변경
+
+### URL
+
+- `PUT /api/participant`
+
+### Request
+
+| param        | type | required | description                 |
+|--------------|------|----------|-----------------------------|
+| courseId        | body | true     | 코스 pk                       |
+| nickname        | body | true     | 수정할 닉네임                       |
+
+
+```json
+{
+   "courseId" : 21,
+   "nickname" : "침착맨"
+}
+```
+
+### Response
+
+- 성공(200)
+
+
 
 ### Response
 
