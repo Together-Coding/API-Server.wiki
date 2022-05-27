@@ -695,7 +695,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ### Request 예시
 
 - `.zip` 파일만 허용
-- form-data로 보내야함
+- `form-data` 로 보내야함
 
 ![image](https://user-images.githubusercontent.com/99577463/170644707-e84c382c-7292-49ba-b35e-57f01fa5ff18.png)
 
