@@ -1,1 +1,1 @@
-Welcome to the Authentication-Server wiki!
+- https://github.com/Together-Coding/API-Server/wiki/API-%EB%AC%B8%EC%84%9C
