@@ -24,7 +24,7 @@
 |          | [레슨 설명 수정](#3-4-레슨-설명-수정)  | PUT    | /api/lesson/description/{lessonId} |
 |          | [레슨 삭제](#3-5-레슨-삭제)                   | DELETE    | /api/lesson    |
 |File      | [파일 업로드](#4-1-파일-업로드)                   | POST    | /api/file    |
-|          | [파일 다운로드](#4-2-파일-다운로드)                   | GET    | /api/file    |
+|          | [파일 다운로드](#4-2-파일-다운로드)                   | POST    | /api/file    |
 |          | [파일 삭제](#4-3-파일-삭제)                   | DELETE    | /api/file    |
 |Participant      | [닉네임 변경](#5-1-닉네임-변경)                   | PUT    | /api/participant    |
 
@@ -695,6 +695,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ### Request 예시
 
 - `.zip` 파일만 허용
+- form-data로 보내야함
 
 ![image](https://user-images.githubusercontent.com/99577463/170644707-e84c382c-7292-49ba-b35e-57f01fa5ff18.png)
 
@@ -733,7 +734,7 @@ JWT expired at 2022-05-04T20:02:08Z. Current time: 2022-05-17T18:49:27Z, a diffe
 ```
 ### Response
 ```url
-https://together-coding-assets.s3.ap-northeast-2.amazonaws.com/?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220527T061337Z&X-Amz-SignedHeaders=host&X-Amz-Expires=604799&X-Amz-Credential=AKIARLQYG5PYPN25RYOC%2F20220527%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=8b747585adf24a3313d58eaddef07c77819f3a144ddbae06e5a16511f65bd440
+https://together-coding-assets.s3.ap-northeast-2.amazonaws.com/?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220527T061337Z&X-Amz-SignedHeaders=host&X-Amz-Expires=604799&X-Amz-Credential=ASLKJDKLWI%289347239487%2Fap-northeast-2%2Fs3%2Faws4_request&X-Amz-Signature=8b747585adf2398472893d58eaddef07c77819f3a144ddbae06e5a16511f65bd931
 ```
 ---
 ## 4-3. 파일 삭제
