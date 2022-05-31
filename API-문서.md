@@ -730,7 +730,7 @@ const onCreate = () => {
 
 ## 4-2. 파일 다운로드
 
-- S3의 Presigned URL 반환
+- S3의 Presigned URL(7일) 반환 
 
 ### URL
 
